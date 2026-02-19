@@ -1,0 +1,21 @@
+in javascript , every property also has hidden setting(flags);
+
+3 type of hidden setting: writable, enumerable, configurable
+all of way true or false value
+
+writable: it decribe for object is changeable?
+if true=> we can change a value
+if false => we can't change a value after any where
+
+enumerable : it describe a object can use many time?
+if true => run as many time in loop (for in, for, for of..)
+if false= >hidden for running
+
+configurable: can property be deleted or false changeable
+true : can deleted
+false: locked forver
+
+
+to see flags:  Object.getOwnPropertyDescriptor(objName);
+
+to cahgne flags: Object.defineProperty(objName, "property", {flags});

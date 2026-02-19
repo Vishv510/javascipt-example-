@@ -1,0 +1,38 @@
+Getter and Setter
+
+it is accessor property
+
+in normal us of object we simple access obj.value and then we modify that value
+but js object also provide accessor value: get , setting
+
+
+getter:  Note: get only use for reading , if we set property this will give error
+let user = {
+  name: "vish",
+  surname: "mor",
+
+  get fullName() {
+    return this.name + " " + this.surname;
+  }
+};
+
+console.log(user.fullName); // don't call two time  object (obj.name , obj.surname) //call only one time
+
+setter:
+let user = {
+  name: "John",
+  surname: "Smith",
+
+  get fullName() {
+    return this.name + " " + this.surname;
+  },
+
+  set fullName(value) {
+    [this.name, this.surname] = value.split(" "); // give array which split the value by  space
+  }
+};
+
+user.fullName = "vish mor";
+
+console.log(user.name);    // vish
+console.log(user.surname); // mor
