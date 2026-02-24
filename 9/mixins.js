@@ -1,5 +1,5 @@
 /* 
-    in js, class cna extend only one class
+    in js, class one extend only one class
 
     problem: but sometime we want multiple behavioers
 
@@ -22,7 +22,7 @@ class User {
   constructor(name) {
     this.name = name;
   }
-}2
+}
 
 // copy mixin methods into User
 Object.assign(User.prototype, sayHiMixin); // we want as many as we want

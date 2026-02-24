@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="width: 300px; height: 300px; background: palegreen;" id="move">
+        mouse move happen
+        <div id="movepoint">
+
+        </div>
+    </div>
+
+        <div style="width: 300px; height: 300px; background: bisque;" id="over">
+        mouse over happen
+        <div id="moveover">
+
+        </div>
+    </div>
+
+        <div style="width: 300px; height: 300px; background: lavenderblush;" id="out">
+        mouse out happen
+        <div id="moveout">
+
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("move").addEventListener("mousemove", (e) => {
+            console.log("mouse point: ", e.pageX, " ", e.pageY)
+            document.getElementById("movepoint").innerText = `mouse point: ${e.pageX}, ${e.pageY}`;
+        })
+
+        document.getElementById("over").addEventListener("mouseover", (e) => {
+            console.log("mouse point: ", e.pageX, " ", e.pageY)
+            document.getElementById("moveover").innerText = `mouse point: ${e.pageX}, ${e.pageY}`;
+        })
+
+        document.getElementById("out").addEventListener("mouseout", (e) => {
+            console.log("mouse point: ", e.pageX, " ", e.pageY)
+            document.getElementById("moveout").innerText = `mouse point: ${e.pageX}, ${e.pageY}`;
+        })
+    </script>
+</body>
+</html>
